@@ -1,0 +1,1 @@
+link file wiki : [https://drive.google.com/file/d/1DdKopJr2Km-Tql4gXf1ZwuSmvoEvNyWT/view?usp=sharing](https://drive.google.com/file/d/1DdKopJr2Km-Tql4gXf1ZwuSmvoEvNyWT/view?usp=sharing)
