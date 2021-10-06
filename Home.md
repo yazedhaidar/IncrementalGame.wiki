@@ -2936,7 +2936,9 @@ normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;
 color:black"><o:p></o:p></span></i></b></p>
 
 <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
-<p><a href="https://drive.google.com/file/d/1ANUzq4dufXTYD4Y7ktrCZG_nujB5E8Fg/view?usp=sharing">Gambar </a></p>
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><span style="mso-no-proof:yes"><a href="https://drive.google.com/file/d/1ANUzq4dufXTYD4Y7ktrCZG_nujB5E8Fg/view?usp=sharing">Gambar </a></span></p>
+
 
 
 
