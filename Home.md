@@ -2645,12 +2645,7 @@ color:black"><o:p></o:p></span></i></b></p>
 <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
 
 <p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
-line-height:normal"><span style="mso-no-proof:yes"><!--[if gte vml 1]><v:shape
- id="Picture_x0020_1" o:spid="_x0000_i1026" type="#_x0000_t75" style='width:476.4pt;
- height:444.6pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="yazed%20materi%209_files/image003.emz" o:title=""
-  cropbottom="12871f" cropright="12964f"/>
-</v:shape><![endif]--><!--[if !vml]--><img border="0" width="635" height="593" src="yazed%20materi%209_files/image004.gif" v:shapes="Picture_x0020_1"><!--[endif]--></span></p>
+line-height:normal"><span style="mso-no-proof:yes"><!--[if gte vml 1]><a href="https://drive.google.com/file/d/1ANUzq4dufXTYD4Y7ktrCZG_nujB5E8Fg/view?usp=sharing">Gambar Class</a></span></p>
 
 <p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
 line-height:normal"><o:p>&nbsp;</o:p></p>
