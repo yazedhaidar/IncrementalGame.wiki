@@ -2686,12 +2686,7 @@ color:black"><o:p></o:p></span></i></b></p>
 <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
 
 <p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
-line-height:normal"><span style="mso-no-proof:yes"><!--[if gte vml 1]><v:shape
- id="Picture_x0020_5" o:spid="_x0000_i1025" type="#_x0000_t75" style='width:275.4pt;
- height:606pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="yazed%20materi%209_files/image005.emz" o:title=""
-  cropbottom="13185f" cropright="13398f"/>
-</v:shape><![endif]--><!--[if !vml]--><img border="0" width="367" height="808" src="yazed%20materi%209_files/image006.gif" v:shapes="Picture_x0020_5"><!--[endif]--></span></p>
+line-height:normal"><span style="mso-no-proof:yes"><!--[if gte vml 1]><a href="https://drive.google.com/file/d/1M_joXeWZp_4zRDhJhoqWfjHadsTTri7Y/view?usp=sharing">Gambar Activity</a><!--[endif]--></span></p>
 
 <p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
 0in;margin-left:21.3pt;text-indent:-21.25pt;line-height:normal;mso-list:l3 level1 lfo1;
