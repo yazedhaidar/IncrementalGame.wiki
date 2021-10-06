@@ -2686,7 +2686,7 @@ color:black"><o:p></o:p></span></i></b></p>
 <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
 
 <p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
-line-height:normal"><span style="mso-no-proof:yes"><!--[if gte vml 1]><a href="https://drive.google.com/file/d/1M_joXeWZp_4zRDhJhoqWfjHadsTTri7Y/view?usp=sharing">Gambar Activity</a><!--[endif]--></span></p>
+line-height:normal"><span style="mso-no-proof:yes"><a href="https://drive.google.com/file/d/1M_joXeWZp_4zRDhJhoqWfjHadsTTri7Y/view?usp=sharing">Gambar Activity</a></span></p>
 
 <p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
 0in;margin-left:21.3pt;text-indent:-21.25pt;line-height:normal;mso-list:l3 level1 lfo1;
