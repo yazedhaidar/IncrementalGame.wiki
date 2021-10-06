@@ -1,4 +1,4 @@
-<head>
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns="http://www.w3.org/TR/REC-html40"><head>
 <meta http-equiv="Content-Type" content="text/html; charset=shift_jis">
 <meta name="ProgId" content="Word.Document">
 <meta name="Generator" content="Microsoft Word 15">
@@ -1516,3 +1516,1227 @@ table.a5
   <o:idmap v:ext="edit" data="1"/>
  </o:shapelayout></xml><![endif]-->
 </head>
+
+<body lang="EN-US" link="#0563C1" vlink="#954F72" style="tab-interval:.5in;
+word-wrap:break-word">
+
+<div class="WordSection1">
+
+<p class="MsoNormal" align="right" style="margin-bottom:0in;text-align:right;
+line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="font-size:25.0pt">Technical Design Document</span></b><span style="font-size:25.0pt"><o:p></o:p></span></p>
+
+<p class="MsoNormal" align="right" style="margin-bottom:0in;text-align:right;
+line-height:normal"><span style="mso-no-proof:yes"><!--[if gte vml 1]><v:shapetype
+ id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t"
+ path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
+ <v:stroke joinstyle="miter"/>
+ <v:formulas>
+  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+  <v:f eqn="sum @0 1 0"/>
+  <v:f eqn="sum 0 0 @1"/>
+  <v:f eqn="prod @2 1 2"/>
+  <v:f eqn="prod @3 21600 pixelWidth"/>
+  <v:f eqn="prod @3 21600 pixelHeight"/>
+  <v:f eqn="sum @0 0 1"/>
+  <v:f eqn="prod @6 1 2"/>
+  <v:f eqn="prod @7 21600 pixelWidth"/>
+  <v:f eqn="sum @8 21600 0"/>
+  <v:f eqn="prod @7 21600 pixelHeight"/>
+  <v:f eqn="sum @10 21600 0"/>
+ </v:formulas>
+ <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+ <o:lock v:ext="edit" aspectratio="t"/>
+</v:shapetype><v:shape id="image1.png" o:spid="_x0000_i1027" type="#_x0000_t75"
+ alt="Shape" style='width:459.6pt;height:5.4pt;visibility:visible;
+ mso-wrap-style:square'>
+ <v:imagedata src="yazed%20materi%209_files/image001.png" o:title="Shape"/>
+</v:shape><![endif]--><!--[if !vml]--><img width="613" height="7" src="yazed%20materi%209_files/image002.gif" alt="Shape" v:shapes="image1.png"><!--[endif]--></span><b style="mso-bidi-font-weight:normal"><span style="font-size:33.0pt">[Incremental
+Game]</span></b><span style="font-size:33.0pt"><o:p></o:p></span></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><span style="font-size:33.0pt"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><span style="font-size:22.0pt"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><span style="font-size:22.0pt"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><span style="font-size:22.0pt"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><span style="font-size:22.0pt"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><span style="font-size:22.0pt"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><span style="font-size:22.0pt"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+
+<span style="font-size:11.0pt;line-height:115%;font-family:&quot;Calibri&quot;,sans-serif;
+mso-fareast-font-family:Calibri;mso-ansi-language:EN-US;mso-fareast-language:
+EN-US;mso-bidi-language:AR-SA"><br clear="all" style="mso-special-character:line-break;
+page-break-before:always">
+</span>
+
+<p class="MsoNormal" style="margin-bottom:10.0pt;line-height:115%"><span style="font-size:16.0pt;line-height:115%;font-family:&quot;Arial&quot;,sans-serif;
+mso-fareast-font-family:Arial"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+3.0pt;margin-left:.3in;text-indent:-.3in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;font-family:
+&quot;Arial&quot;,sans-serif;mso-fareast-font-family:Arial">Content version history<o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<table class="a" border="1" cellspacing="0" cellpadding="0" width="624" style="border-collapse:
+ collapse;mso-table-layout-alt:fixed;border:none;mso-border-alt:solid black .5pt;
+ mso-padding-alt:0in 5.4pt 0in 5.4pt;mso-border-insideh:.5pt solid black;
+ mso-border-insidev:.5pt solid black">
+ <tbody><tr style="mso-yfti-irow:0;mso-yfti-firstrow:yes">
+  <td width="156" valign="top" style="width:117.0pt;border:solid black 1.0pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:black">Time<o:p></o:p></span></b></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:black">Ver</span><span style="color:white"><o:p></o:p></span></b></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:black">Author</span><span style="color:white"><o:p></o:p></span></b></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:black">Changes</span><span style="color:white">/improvement<o:p></o:p></span></b></p>
+  </td>
+ </tr>
+ <tr style="mso-yfti-irow:1">
+  <td width="156" valign="top" style="width:117.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="font-size:10.0pt">05-10-2020<o:p></o:p></span></b></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:10.0pt">0.0<o:p></o:p></span></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:10.0pt">Yazed<o:p></o:p></span></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:10.0pt">Initial Document<o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style="mso-yfti-irow:2">
+  <td width="156" valign="top" style="width:117.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="font-size:10.0pt"><o:p>&nbsp;</o:p></span></b></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:10.0pt"><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:10.0pt"><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:10.0pt"><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style="mso-yfti-irow:3;mso-yfti-lastrow:yes">
+  <td width="156" valign="top" style="width:117.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="font-size:10.0pt"><o:p>&nbsp;</o:p></span></b></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:10.0pt"><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:10.0pt"><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width="156" valign="top" style="width:117.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:10.0pt"><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+</tbody></table>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<span style="font-size:11.0pt;line-height:115%;font-family:&quot;Calibri&quot;,sans-serif;
+mso-fareast-font-family:Calibri;mso-ansi-language:EN-US;mso-fareast-language:
+EN-US;mso-bidi-language:AR-SA"><br clear="all" style="mso-special-character:line-break;
+page-break-before:always">
+</span>
+
+<p class="MsoNormal" style="margin-bottom:10.0pt;line-height:115%"><span style="font-size:16.0pt;line-height:115%;font-family:&quot;Arial&quot;,sans-serif;
+mso-fareast-font-family:Arial"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+3.0pt;margin-left:.3in;text-indent:-.3in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;font-family:
+&quot;Arial&quot;,sans-serif;mso-fareast-font-family:Arial">Table of Content<o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:5.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">Template Version history</span></a><a href="about:blank"><span style="color:#0563C1">1</span></a></p>
+
+<p class="MsoNormal" style="margin-bottom:5.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">Content version history</span></a><a href="about:blank"><span style="color:#0563C1">2</span></a></p>
+
+<p class="MsoNormal" style="margin-bottom:5.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">Table of Content</span></a><a href="about:blank"><span style="color:#0563C1">3</span></a></p>
+
+<p class="MsoNormal" style="margin-bottom:5.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">1Introduction</span></a><a href="about:blank"><span style="color:#0563C1">4</span></a></p>
+
+<p class="MsoNormal" style="margin-bottom:5.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">2Technical Overview</span></a><a href="about:blank"><span style="color:#0563C1">4</span></a></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">2.1Target System Requirements</span></a><a href="about:blank"><span style="color:#0563C1">4</span></a></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">2.2Tools Used</span></a><a href="about:blank"><span style="color:#0563C1">4</span></a></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">2.3Engines &amp; Middleware</span></a><a href="about:blank"><span style="color:#0563C1">5</span></a></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">2.4File Format</span></a><a href="about:blank"><span style="color:#0563C1">5</span></a></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">2.5Technical Code</span></a><a href="about:blank"><span style="color:#0563C1">5</span></a></p>
+
+<p class="MsoNormal" style="margin-bottom:5.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">3Technical Feature</span></a><a href="about:blank"><span style="color:#0563C1">5</span></a></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal">3.1 Auto Collect System</p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal">3.2 Tap to collect gold</p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal">3.3 Upgrade Level Game</p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal">3.4 Unlock Resources</p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal">3.5 Achievement</p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal"><span class="GramE">3.6<span style="mso-spacerun:yes">&nbsp; </span>Local</span> Save</p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal">3.7 Cloud Save</p>
+
+<p class="MsoNormal" style="margin-bottom:5.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">4Technical Design</span></a><a href="about:blank"><span style="color:#0563C1">6</span></a></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">4.1System Architecture</span></a><a href="about:blank"><span style="color:#0563C1">6</span></a></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">4.2Class Diagram</span></a><a href="about:blank"><span style="color:#0563C1">7</span></a></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">4.3Database Diagram</span></a><a href="about:blank"><span style="color:#0563C1">8</span></a></p>
+
+<p class="MsoNormal" style="margin-bottom:5.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">5Administrative Data</span></a><a href="about:blank"><span style="color:#0563C1">8</span></a></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:5.0pt;
+margin-left:11.0pt;line-height:normal">5.1 Firebase</p>
+
+<p class="MsoNormal" style="margin-bottom:5.0pt;line-height:normal"><a href="about:blank"><span style="color:blue">7Other Notes</span></a><a href="about:blank"><span style="color:#0563C1">9</span></a></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal">￼</p>
+
+<span style="font-size:11.0pt;line-height:115%;font-family:&quot;Calibri&quot;,sans-serif;
+mso-fareast-font-family:Calibri;mso-ansi-language:EN-US;mso-fareast-language:
+EN-US;mso-bidi-language:AR-SA"><br clear="all" style="mso-special-character:line-break;
+page-break-before:always">
+</span>
+
+<p class="MsoNormal" style="margin-bottom:10.0pt;line-height:115%"><span style="font-size:16.0pt;line-height:115%;font-family:&quot;Arial&quot;,sans-serif;
+mso-fareast-font-family:Arial"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+3.0pt;margin-left:.5in;text-indent:-.25in;line-height:normal;mso-list:l3 level1 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;color:black"><span style="mso-list:Ignore">1<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Introduction</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="Default">Incremental Game <span class="SpellE">merupakan</span> game <span class="SpellE"><span style="color:windowtext">dimana</span></span><span style="color:windowtext"> player <span class="SpellE">bertujuan</span> <span class="SpellE">menghasilkan</span> gold <span class="SpellE">untuk</span> <span class="SpellE">mengupgrade</span> <span class="SpellE">setiap</span> resource yang <span class="SpellE">ada</span> <span class="SpellE">untuk</span> <span class="SpellE">selalu</span>
+<span class="SpellE">memajukan</span> progress-<span class="SpellE">nya</span>.</span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+3.0pt;margin-left:35.45pt;text-indent:-.25in;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">1.1</span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Purpose &amp; Objective</span></i></b><b style="mso-bidi-font-weight:
+normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;
+color:black"><o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;text-align:justify;text-justify:
+inter-ideograph;line-height:normal"><span style="font-size:12.0pt;font-family:
+&quot;Times New Roman&quot;,serif;mso-bidi-font-style:italic">Incremental Game <span class="SpellE">ditargetkan</span> <span class="SpellE">untuk</span> <span class="SpellE">pemain</span> casual, <span class="SpellE">terutama</span> <span class="SpellE">untuk</span> <span class="SpellE">pemain</span> yang <span class="SpellE">membutuhkan</span> <span class="SpellE">hiburan</span> di sela <span class="SpellE">sela</span> <span class="SpellE">aktifitas</span> para <span class="SpellE">pemain</span>.<o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;text-align:justify;text-justify:
+inter-ideograph;line-height:normal"><span style="font-size:12.0pt;font-family:
+&quot;Times New Roman&quot;,serif;mso-bidi-font-style:italic">Target <span class="SpellE">utama</span>
+game <span class="SpellE">ini</span> <span class="SpellE">adalah</span> <span class="SpellE">menghasilkan</span> gold <span class="SpellE">untuk</span> <span class="SpellE">mengupgrade</span> </span><span class="SpellE"><span style="font-size:12.0pt">setiap</span></span><span style="font-size:12.0pt">
+resource <span class="SpellE">untuk</span> <span class="SpellE">memajukan</span>
+progress.</span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-bidi-font-style:italic"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;text-align:justify;text-justify:
+inter-ideograph;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:35.45pt;text-align:justify;text-justify:inter-ideograph;text-indent:
+-.25in;line-height:normal;mso-list:l3 level2 lfo1;border:none;mso-padding-alt:
+31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">1.2</span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Project Scope</span></i></b><b style="mso-bidi-font-weight:
+normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;
+color:black"><o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;text-align:justify;text-justify:
+inter-ideograph;line-height:normal"><span style="font-size:12.0pt;font-family:
+&quot;Times New Roman&quot;,serif;mso-bidi-font-style:italic">Pada game <span class="SpellE">ini</span> <span class="SpellE">diimplementasikan</span> <span class="SpellE">fitur-fitur</span> <span class="SpellE">berikut</span><o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpFirst" style="margin-bottom:0in;mso-add-space:auto;
+text-align:justify;text-justify:inter-ideograph;text-indent:-.25in;line-height:
+normal;mso-list:l1 level1 lfo5"><!--[if !supportLists]--><span style="font-size:
+12.0pt;font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
+Symbol;mso-bidi-font-style:italic"><span style="mso-list:Ignore">·<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><!--[endif]--><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:
+italic">Auto collect <span class="SpellE">sytem</span><o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="margin-bottom:0in;mso-add-space:
+auto;text-align:justify;text-justify:inter-ideograph;text-indent:-.25in;
+line-height:normal;mso-list:l1 level1 lfo5"><!--[if !supportLists]--><span style="font-size:12.0pt;font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol;mso-bidi-font-style:italic"><span style="mso-list:
+Ignore">·<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><!--[endif]--><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-bidi-font-style:italic">Tap to Collect Gold<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="margin-bottom:0in;mso-add-space:
+auto;text-align:justify;text-justify:inter-ideograph;text-indent:-.25in;
+line-height:normal;mso-list:l1 level1 lfo5"><!--[if !supportLists]--><span style="font-size:12.0pt;font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol;mso-bidi-font-style:italic"><span style="mso-list:
+Ignore">·<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><!--[endif]--><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-bidi-font-style:italic">Upgrade Level game<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="margin-bottom:0in;mso-add-space:
+auto;text-align:justify;text-justify:inter-ideograph;text-indent:-.25in;
+line-height:normal;mso-list:l1 level1 lfo5"><!--[if !supportLists]--><span style="font-size:12.0pt;font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol;mso-bidi-font-style:italic"><span style="mso-list:
+Ignore">·<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><!--[endif]--><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-bidi-font-style:italic">Unlock Resources<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="margin-bottom:0in;mso-add-space:
+auto;text-align:justify;text-justify:inter-ideograph;text-indent:-.25in;
+line-height:normal;mso-list:l1 level1 lfo5"><!--[if !supportLists]--><span style="font-size:12.0pt;font-family:Symbol;mso-fareast-font-family:Symbol;
+mso-bidi-font-family:Symbol;mso-bidi-font-style:italic"><span style="mso-list:
+Ignore">·<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><!--[endif]--><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-bidi-font-style:italic">Achievement<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpLast" style="margin-bottom:0in;mso-add-space:auto;
+text-align:justify;text-justify:inter-ideograph;text-indent:-.25in;line-height:
+normal;mso-list:l1 level1 lfo5"><!--[if !supportLists]--><span style="font-size:
+12.0pt;font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
+Symbol;mso-bidi-font-style:italic"><span style="mso-list:Ignore">·<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><!--[endif]--><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:
+italic">Save/Load local and cloud<o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:.5in;text-indent:-.25in;line-height:150%;mso-list:l3 level1 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;line-height:
+150%;color:black"><span style="mso-list:Ignore">2<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;line-height:150%;font-family:&quot;Arial&quot;,sans-serif;
+mso-fareast-font-family:Arial;color:black">Technical Overview</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;line-height:
+150%;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:3.0pt;
+margin-left:35.45pt;text-indent:-.25in;line-height:150%;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;line-height:150%;color:black"><span style="mso-list:
+Ignore">2.1</span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;line-height:
+150%;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:Arial;color:black">Target
+System Requirements</span></i></b><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;line-height:
+150%;color:black"><o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:150%"><b style="mso-bidi-font-weight:normal">Platform/OS</b>: Android 4.1 API level 16</p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:150%"><b style="mso-bidi-font-weight:normal">RAM</b>: 512</p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+3.0pt;margin-left:35.45pt;text-indent:-.25in;line-height:150%;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;line-height:150%;color:black"><span style="mso-list:
+Ignore">2.2</span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;line-height:
+150%;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:Arial;color:black">Tools
+Used</span></i></b><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:
+normal"><span style="font-size:14.0pt;line-height:150%;color:black"><o:p></o:p></span></i></b></p>
+
+<table class="a0" border="1" cellspacing="0" cellpadding="0" width="624" style="border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-border-alt:solid black .5pt;mso-padding-alt:0in 5.4pt 0in 5.4pt;
+ mso-border-insideh:.5pt solid black;mso-border-insidev:.5pt solid black">
+ <tbody><tr style="mso-yfti-irow:0;mso-yfti-firstrow:yes">
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+  line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:black">Users<o:p></o:p></span></b></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+  line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:black">Tool<o:p></o:p></span></b></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+  line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:black">Use<o:p></o:p></span></b></p>
+  </td>
+ </tr>
+ <tr style="mso-yfti-irow:1">
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal">Prog<o:p></o:p></b></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal">Unity</p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b>Ver
+  2018.3.6f1</b><b style="mso-bidi-font-weight:normal"><o:p></o:p></b></p>
+  </td>
+ </tr>
+ <tr style="mso-yfti-irow:2">
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal">Prog<o:p></o:p></b></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;color:#24292F;background:#F6F8FA">Firebase
+  SDK</span></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="Default"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;color:#24292F;
+  background:#F6F8FA">Firebase Unity SDK</span><span style="font-size:11.0pt"><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style="mso-yfti-irow:3;mso-yfti-lastrow:yes">
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal">Prog<o:p></o:p></b></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:12.0pt;line-height:normal"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;color:#24292F">Android SDK<o:p></o:p></span></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:12.0pt;line-height:normal"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;color:#24292F">Android API Level 28<o:p></o:p></span></p>
+  <p class="Default"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;color:#24292F;
+  background:#F6F8FA"><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+</tbody></table>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+3.0pt;margin-left:35.45pt;text-indent:-.25in;line-height:150%;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;line-height:150%;color:black"><span style="mso-list:
+Ignore">2.3</span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;line-height:
+150%;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:Arial;color:black">Engines
+&amp; Middleware</span></i></b><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;line-height:
+150%;color:black"><o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif">Game <span class="SpellE">ini</span> <span class="SpellE">akan</span> <span class="SpellE">dibuat</span>
+<span class="SpellE">dengan</span> <span class="SpellE">menggunakan</span> Unity2D
+game engine. <o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+3.0pt;margin-left:35.45pt;text-indent:-.25in;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">2.4</span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">File Format</span></i></b><b style="mso-bidi-font-weight:
+normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;
+color:black"><o:p></o:p></span></i></b></p>
+
+<table class="a1" border="1" cellspacing="0" cellpadding="0" width="624" style="border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-border-alt:solid black .5pt;mso-padding-alt:0in 5.4pt 0in 5.4pt;
+ mso-border-insideh:.5pt solid black;mso-border-insidev:.5pt solid black">
+ <tbody><tr style="mso-yfti-irow:0;mso-yfti-firstrow:yes">
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:white">File type<o:p></o:p></span></b></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:white">Extension<o:p></o:p></span></b></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:white">Description<o:p></o:p></span></b></p>
+  </td>
+ </tr>
+ <tr style="mso-yfti-irow:1">
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal">Assets<o:p></o:p></b></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal">.<span class="SpellE">png</span></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal">Image used in
+  game</p>
+  </td>
+ </tr>
+ <tr style="mso-yfti-irow:2;mso-yfti-lastrow:yes">
+  <td width="208" valign="top" style="width:156.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal">Code Scripts<o:p></o:p></b></p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal">.cs</p>
+  </td>
+  <td width="208" valign="top" style="width:156.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal">Game Script</p>
+  </td>
+ </tr>
+</tbody></table>
+
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:35.45pt;text-indent:-21.25pt;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">2.5<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp; </span></span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Technical Code</span></i></b><b style="mso-bidi-font-weight:
+normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;
+color:black"><o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:21.3pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">2.5.1<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Technical specification</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<table class="a2" border="1" cellspacing="0" cellpadding="0" width="624" style="border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-border-alt:solid black .5pt;mso-padding-alt:0in 5.4pt 0in 5.4pt;
+ mso-border-insideh:.5pt solid black;mso-border-insidev:.5pt solid black">
+ <tbody><tr style="mso-yfti-irow:0;mso-yfti-firstrow:yes">
+  <td width="312" valign="top" style="width:3.25in;border:solid black 1.0pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:white">Type<o:p></o:p></span></b></p>
+  </td>
+  <td width="312" valign="top" style="width:3.25in;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal"><span style="color:white">Description<o:p></o:p></span></b></p>
+  </td>
+ </tr>
+ <tr style="mso-yfti-irow:1">
+  <td width="312" valign="top" style="width:3.25in;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal">Platform<o:p></o:p></b></p>
+  </td>
+  <td width="312" valign="top" style="width:3.25in;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal">Android
+  Mobile</p>
+  </td>
+ </tr>
+ <tr style="mso-yfti-irow:2;mso-yfti-lastrow:yes">
+  <td width="312" valign="top" style="width:3.25in;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black .5pt;mso-border-alt:solid black .5pt;
+  padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><b style="mso-bidi-font-weight:normal">Programming Language<o:p></o:p></b></p>
+  </td>
+  <td width="312" valign="top" style="width:3.25in;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black .5pt;mso-border-left-alt:solid black .5pt;
+  mso-border-alt:solid black .5pt;padding:0in 5.4pt 0in 5.4pt">
+  <p class="MsoNormal" style="margin-bottom:0in;line-height:normal">C#</p>
+  </td>
+ </tr>
+</tbody></table>
+
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+
+<span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:
+Calibri;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:
+AR-SA"><br clear="all" style="mso-special-character:line-break;page-break-before:
+always">
+</span>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:.5in;text-indent:-.25in;line-height:normal;mso-list:l3 level1 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;color:black"><span style="mso-list:Ignore">3<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Technical Feature</span></b><b style="mso-bidi-font-weight:
+normal"><span style="font-size:16.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:3.0pt;
+margin-left:56.7pt;text-indent:-29.45pt;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">3.1<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Auto Collect</span></i></b><b style="mso-bidi-font-weight:
+normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;
+color:black"><o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;text-indent:9.0pt;line-height:normal"><span class="SpellE"><i style="mso-bidi-font-style:normal">Penjelasan</i></span><i style="mso-bidi-font-style:normal"> <span class="SpellE">fitur</span> dan problem
+yang <span class="SpellE">dihadapi</span>, dan <span class="SpellE">solusinya</span></i></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal">Pada game <span class="SpellE">ketika</span> Ketika <span class="SpellE">dimulai</span> gold yang <span class="SpellE">dimiliki</span> player <span class="SpellE">akan</span> <span class="SpellE">terus</span> <span class="SpellE">bertambah</span> <span class="SpellE">tiap</span> <span class="SpellE">detiknya</span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.1.1<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><span class="SpellE"><b style="mso-bidi-font-weight:
+normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Implementatation</span></b></span><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:
+&quot;Cambria&quot;,serif;mso-fareast-font-family:Cambria;mso-bidi-font-family:Cambria;
+color:black"> 1 – UI text Game object</span></b><b style="mso-bidi-font-weight:
+normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span class="SpellE">Membuat</span> game object UI text pada canvas <span class="SpellE">untuk</span>
+<span class="SpellE">menampilkan</span> <span class="SpellE">informasi</span> gold
+dan <span class="SpellE">informasi</span> auto collect/second</p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.1.2<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Implementation 2 – Game
+Manager Script</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:0in;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><span class="SpellE"><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;color:black;mso-bidi-font-weight:bold">Membuat</span></span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:black;
+mso-bidi-font-weight:bold"> Script <span class="SpellE">GamaManager</span> <span class="SpellE">untuk</span> </span><span class="SpellE"><span style="font-size:
+12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white;
+mso-bidi-font-weight:bold">mengeksekusi</span></span><span style="font-size:
+12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white;
+mso-bidi-font-weight:bold"> <span class="SpellE">fungsi</span>&nbsp;<em>auto-collect</em>&nbsp;<span class="SpellE">setiap</span> <span class="SpellE">detik</span>. <span class="SpellE">Fungsi</span>
+<span class="SpellE">berisi</span> <span class="SpellE">menghitung</span> <span class="SpellE">jumlah</span> gold <span class="SpellE">lalu</span> <span class="SpellE">ditambahkan</span> pada <span class="SpellE">totalgold</span>
+property pada game manager</span><span style="font-size:12.0pt;font-family:
+&quot;Times New Roman&quot;,serif;color:black;mso-bidi-font-weight:bold"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.1.3<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Selected <span class="SpellE">Implementatio</span></span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:
+italic">UI Canvas game object pada unity <span class="SpellE">digunakan</span> <span class="SpellE">untuk</span> <span class="SpellE">menampilkan</span> <span class="SpellE">ui</span> <span class="SpellE">lalu</span> <span class="SpellE">untuk</span>
+<span class="SpellE">menampilkan</span> gold dan auto collect <span class="SpellE">digunakanlah</span>
+game object <span class="SpellE">ui</span> <span class="GramE">text .</span> text <span class="SpellE">tersebut</span> <span class="SpellE">lalu</span> <span class="SpellE">diatur</span>
+<span class="SpellE">dalam</span> script game manager<o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:
+italic"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:
+italic"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:3.0pt;
+margin-left:56.7pt;text-indent:-28.35pt;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">3.2<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Tap to Collect Gold</span></i></b><b style="mso-bidi-font-weight:
+normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;
+color:black"><o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;text-indent:9.0pt;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:
+italic">Player <span class="SpellE">dapat</span> </span><i style="mso-bidi-font-style:
+normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif">men-tap
+</span></i><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-bidi-font-style:italic">ikon <span class="SpellE">koin</span> pada layer <span class="SpellE">untuk</span> <span class="SpellE">mendapatkan</span> gold <span class="SpellE">lebih</span> <span class="SpellE">banyak</span>. Gold yang <span class="SpellE">didapat</span> <span class="SpellE">dari</span> <span class="SpellE">tiap</span>
+</span><i style="mso-bidi-font-style:normal"><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif">tap</span></i><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:italic"> <span class="SpellE">banyaknya</span> <span class="SpellE">adalah</span> total </span><i style="mso-bidi-font-style:normal"><span style="font-size:12.0pt;font-family:
+&quot;Times New Roman&quot;,serif">output gold</span></i><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:italic"> <span class="SpellE">untuk</span> <span class="SpellE">tiap</span> </span><i style="mso-bidi-font-style:normal"><span style="font-size:12.0pt;font-family:
+&quot;Times New Roman&quot;,serif">resource </span></i><span class="SpellE"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:
+italic">udah</span></span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-bidi-font-style:italic"> di unlock. </span><i style="mso-bidi-font-style:
+normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif">Output
+</span></i><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-bidi-font-style:italic">resource <span class="SpellE">dihitung</span> <span class="SpellE">dengan</span> <span class="SpellE">rumus</span> Base<o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.2.1<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Implementation 1 – Tap area
+game object</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span class="SpellE"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+color:#24292F;background:white">Membuat</span></span><span style="font-size:
+12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white">&nbsp;<em>game
+object</em>&nbsp;Tap Area yang <span class="SpellE">mencakup</span> <span class="SpellE">semua</span> area yang <span class="SpellE">dapat</span> di&nbsp;<em>tap</em>&nbsp;oleh&nbsp;<em>player</em>&nbsp;<span class="SpellE">untuk</span> <span class="SpellE">mendapatkan</span>&nbsp;<em>gold</em>.</span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.2.2<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Implementation 2 – Tap Area
+Script</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:
+12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><span class="SpellE"><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;color:black;mso-bidi-font-weight:bold">Membuat</span></span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:black;
+mso-bidi-font-weight:bold"> Script <span class="SpellE">TapArea</span> yang <span class="SpellE">berisi</span> </span><em><span style="font-size:12.0pt;color:#24292F;
+background:white">event listener</span></em><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white">&nbsp;</span><span class="SpellE"><code><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-fareast-font-family:Calibri;color:#24292F">OnPointerDown</span></code></span><code><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:
+Calibri;color:#24292F"> yang <span class="SpellE">berfungsi</span> <span class="SpellE">untuk</span> <span class="SpellE">membuat</span> tap area game
+object <span class="SpellE">dapat</span> di <span class="SpellE">klik</span> <span class="SpellE">dengan</span> mouse</span></code><b style="mso-bidi-font-weight:
+normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.2.3<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Selected Implementation</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><span class="SpellE"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;
+color:#24292F;background:white">Dengan</span></span><span style="font-family:
+&quot;Segoe UI&quot;,sans-serif;color:#24292F;background:white"> <span class="SpellE">menggunakan</span>&nbsp;</span><code><span style="font-size:10.0pt;font-family:Consolas;mso-fareast-font-family:Calibri;
+color:#24292F">Tap Area</span></code><span style="font-family:&quot;Segoe UI&quot;,sans-serif;
+color:#24292F;background:white">&nbsp;<span class="SpellE">maka</span>&nbsp;<em><span style="font-family:&quot;Segoe UI&quot;,sans-serif">player</span></em>&nbsp;<span class="SpellE">tidak</span> <span class="SpellE">harus</span>&nbsp;<em><span style="font-family:&quot;Segoe UI&quot;,sans-serif">tap</span></em>&nbsp;<span class="SpellE">koin</span> <span class="SpellE">dengan</span> sangat <span class="SpellE">akurat</span>, <span class="SpellE">dengan</span> <span class="SpellE">begitu</span> player <span class="SpellE">dapat</span>&nbsp;<em><span style="font-family:&quot;Segoe UI&quot;,sans-serif">tap</span></em>&nbsp;<span class="SpellE">dimana</span> <span class="SpellE">saja</span> <span class="SpellE">asal</span>
+<span class="SpellE">didalam</span>&nbsp;</span><code><span style="font-size:
+10.0pt;font-family:Consolas;mso-fareast-font-family:Calibri;color:#24292F">Tap
+Area</span></code><span style="font-family:&quot;Segoe UI&quot;,sans-serif;color:#24292F;
+background:white">&nbsp;<span class="SpellE">tersebut</span>.<o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;
+color:#24292F;background:white"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;
+color:#24292F;background:white"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;
+color:#24292F;background:white"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p>&nbsp;</o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:3.0pt;
+margin-left:56.7pt;text-indent:-28.35pt;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">3.3<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black">Upgrade Level<o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span class="SpellE"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+color:#24292F;background:white">Setiap</span></span><span style="font-size:
+12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white">&nbsp;<em>resource</em>&nbsp;<span class="SpellE">dapat</span> <span class="SpellE">diupgrade</span>&nbsp;<em>level</em>-<span class="SpellE">nya</span> <span class="SpellE">sehingga</span>&nbsp;<em>gold</em>&nbsp;yang
+<span class="SpellE">didapatkan</span> <span class="SpellE">dari</span>&nbsp;<em>resource</em>&nbsp;<span class="SpellE">itu</span> <span class="SpellE">lebih</span> <span class="SpellE">banyak</span></span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.3.1<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Solution 1</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><span class="SpellE"><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:Cambria;color:black;
+mso-bidi-font-weight:bold">Menambahkan</span></span><span style="font-size:
+12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:Cambria;
+color:black;mso-bidi-font-weight:bold"> <span class="SpellE"><span class="GramE">fungsi</span></span><span class="GramE"> <span style="mso-spacerun:yes">&nbsp;</span><span class="SpellE">upgradecost</span></span>
+pada script <span class="SpellE">untuk</span> <span class="SpellE">menampilkan</span>
+<span class="SpellE">ui</span> text upgrade dan </span><span style="font-size:
+12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white;
+mso-bidi-font-weight:bold">Tingkat&nbsp;<em>level</em>&nbsp;<span class="SpellE">disimpan</span>
+di <span class="SpellE">dalam</span>&nbsp;<em>property</em>&nbsp;pada <span class="SpellE">kelas</span> masing-masing&nbsp;<em>resource</em>&nbsp;<span class="SpellE">dengan</span>&nbsp;<em>access private</em>. <span class="SpellE">Setiap</span>&nbsp;<em>button</em>&nbsp;"Upgrade"
+<span class="SpellE">diklik</span> <span class="SpellE">maka</span>&nbsp;<em>level</em>&nbsp;<span class="SpellE">dinaikkan</span> <span class="SpellE">satu</span>.</span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:black;
+mso-bidi-font-weight:bold"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.3.2<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Selected Implementation</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span class="SpellE"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif">fungsi</span></span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif"> upgrade cost <span class="SpellE">digunakan</span> <span class="SpellE">untuk</span> <span class="SpellE">menampilkan</span> <span class="SpellE">ui</span> text dan <em><span style="color:#24292F;background:white">private property </span></em><span class="SpellE"><span class="GramE"><em><span style="color:#24292F;background:white;
+font-style:normal">digunakan</span></em></span></span><span class="GramE"><em><span style="color:#24292F;background:white;font-style:normal"> </span></em><span style="color:#24292F;background:white">&nbsp;<span class="SpellE">sehingga</span></span></span><span style="color:#24292F;background:white">&nbsp;<em>level</em>&nbsp;<span class="SpellE">tidak</span> <span class="SpellE">dapat</span> <span class="SpellE">diubah</span>
+oleh <span class="SpellE">kelas</span> lain.</span><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:3.0pt;line-height:normal;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p>&nbsp;</o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:3.0pt;line-height:normal;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><o:p>&nbsp;</o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:3.0pt;
+margin-left:56.7pt;text-indent:-28.35pt;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">3.4<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black">Unlock Resources<o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:12.0pt;line-height:normal;background:
+white"><i><span style="font-size:12.0pt;font-family:&quot;Segoe UI&quot;,sans-serif;
+mso-fareast-font-family:&quot;Times New Roman&quot;;color:#24292F;mso-fareast-language:
+JA">Resource</span></i><span style="font-size:12.0pt;font-family:&quot;Segoe UI&quot;,sans-serif;
+mso-fareast-font-family:&quot;Times New Roman&quot;;color:#24292F;mso-fareast-language:
+JA">&nbsp;<span class="SpellE">dalam</span> game <span class="SpellE">ini</span> <span class="SpellE">ada</span> 4 <span class="SpellE">macam</span> <span class="SpellE">yaitu</span>:<o:p></o:p></span></p>
+
+<ul type="disc">
+ <li class="MsoNormal" style="color:#24292F;mso-margin-top-alt:auto;mso-margin-bottom-alt:
+     auto;line-height:normal;mso-list:l2 level1 lfo6;tab-stops:list .5in;
+     background:white"><span style="font-size:12.0pt;font-family:&quot;Segoe UI&quot;,sans-serif;
+     mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:JA">Student<o:p></o:p></span></li>
+ <li class="MsoNormal" style="color:#24292F;margin-top:3.0pt;mso-margin-bottom-alt:
+     auto;line-height:normal;mso-list:l2 level1 lfo6;tab-stops:list .5in;
+     background:white"><span style="font-size:12.0pt;font-family:&quot;Segoe UI&quot;,sans-serif;
+     mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:JA">Internship<o:p></o:p></span></li>
+ <li class="MsoNormal" style="color:#24292F;margin-top:3.0pt;mso-margin-bottom-alt:
+     auto;line-height:normal;mso-list:l2 level1 lfo6;tab-stops:list .5in;
+     background:white"><span style="font-size:12.0pt;font-family:&quot;Segoe UI&quot;,sans-serif;
+     mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:JA">Junior
+     Employee<o:p></o:p></span></li>
+ <li class="MsoNormal" style="color:#24292F;margin-top:3.0pt;mso-margin-bottom-alt:
+     auto;line-height:normal;mso-list:l2 level1 lfo6;tab-stops:list .5in;
+     background:white"><span style="font-size:12.0pt;font-family:&quot;Segoe UI&quot;,sans-serif;
+     mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:JA">Senior
+     Employee<o:p></o:p></span></li>
+</ul>
+
+<p class="MsoNormal" style="margin-top:3.0pt;mso-margin-bottom-alt:auto;
+line-height:normal;background:white"><span style="font-size:12.0pt;font-family:
+&quot;Times New Roman&quot;,serif;color:#24292F;background:white">Dimana <span class="SpellE">semua</span>&nbsp;<em>resource</em>&nbsp;<span class="SpellE">dapat</span>
+di-<em>unlock</em>&nbsp;<span class="SpellE">kecuali</span>&nbsp;<em>resource</em>&nbsp;<span class="SpellE">pertama</span>, <span class="SpellE">yaitu</span> "Student".&nbsp;<em>Resource</em>&nbsp;<span class="SpellE">dapat</span> di-<em>unlock</em>&nbsp;<span class="SpellE">sesuai</span>
+<span class="SpellE">dengan</span> <span class="SpellE">harga</span>&nbsp;<em>unlock</em>-<span class="SpellE">nya</span>.</span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-fareast-font-family:&quot;Times New Roman&quot;;color:#24292F;mso-fareast-language:
+JA"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.4.1<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Implementation 1 –
+Active/Deactivate Game Object</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:0in;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><span class="SpellE"><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:Cambria;color:black;
+mso-bidi-font-weight:bold">Setiap</span></span><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:Cambria;color:black;
+mso-bidi-font-weight:bold"> </span><b style="mso-bidi-font-weight:normal"><i><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:
+Cambria;color:black">resource unlock <span class="GramE">cost<span style="font-weight:normal;mso-bidi-font-weight:bold;font-style:normal"><span style="mso-spacerun:yes">&nbsp; </span><span class="SpellE">merupakan</span></span></span></span></i></b><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:
+Cambria;color:black;mso-bidi-font-weight:bold"> <i>game object </i><span class="SpellE">sehingga</span> Ketika <span class="SpellE">aktif</span> <span class="SpellE">maka</span> resource <span class="SpellE">tersebut</span> <span class="SpellE">akan</span> <span class="SpellE">ter</span> unlock</span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:black;
+mso-bidi-font-weight:bold"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.4.2<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Selected Implementation</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoListParagraphCxSpFirst" style="margin-bottom:0in;mso-add-space:auto;
+line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+mso-bidi-font-style:italic">Active/<span class="SpellE">deactive</span> game
+object <span class="SpellE">digunakan</span> pada <span class="SpellE">fitur</span>
+unlock resource agar <span class="SpellE">mudah</span> <span class="SpellE">pengerjaanya</span><o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="margin-bottom:0in;mso-add-space:
+auto;line-height:normal"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+
+<p class="MsoListParagraphCxSpLast" style="margin-bottom:0in;mso-add-space:auto;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:3.0pt;
+margin-left:56.7pt;text-indent:-28.35pt;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">3.5<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black">Achievement<o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;text-indent:9.0pt;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:
+italic">Player <span class="SpellE">Mendapatkan</span> <span class="SpellE">achievemenyt</span>
+<span class="SpellE">baru</span> <span class="SpellE">setiap</span> unlock resource<o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;text-indent:9.0pt;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:
+italic"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-bidi-font-style:
+italic"><o:p>&nbsp;</o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.5.1<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Implementation 1 – Singleton
+pada Achievement Class</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span class="SpellE"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+color:#24292F;background:white">Buat</span></span><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white"> singleton <span class="SpellE">untuk</span> meng-<em>handle</em>&nbsp;<span class="SpellE">ketika</span>&nbsp;<em>player
+unlock resource</em>&nbsp;<span class="SpellE">baru</span>.</span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.5.2<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Selected Implementation</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoListParagraphCxSpFirst" style="margin-bottom:0in;mso-add-space:auto;
+line-height:normal"><span class="SpellE"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;
+color:#24292F;background:white">Untuk</span></span><span style="font-family:
+&quot;Segoe UI&quot;,sans-serif;color:#24292F;background:white"> meng-<em><span style="font-family:&quot;Segoe UI&quot;,sans-serif">handle</span></em>&nbsp;<em><span style="font-family:&quot;Segoe UI&quot;,sans-serif">achievement</span></em>&nbsp;<span class="SpellE">hanya</span> <span class="SpellE">diperlukan</span> <span class="SpellE">satu</span>&nbsp;<em><span style="font-family:&quot;Segoe UI&quot;,sans-serif">instance</span></em>&nbsp;<span class="SpellE">saja</span>, oleh <span class="SpellE">karena</span> <span class="SpellE">itu</span> <span class="SpellE">gunakan</span> singleton.</span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="margin-bottom:0in;mso-add-space:
+auto;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoListParagraphCxSpLast" style="margin-bottom:0in;mso-add-space:auto;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:3.0pt;
+margin-left:56.7pt;text-indent:-28.35pt;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">3.6<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black">Local Save <o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span class="SpellE"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+color:#24292F;background:white">Semua</span></span><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white">&nbsp;<em>progress
+player</em>&nbsp;<span class="SpellE">akan</span> <span class="SpellE">disimpan</span>
+di <span class="SpellE">sebuah</span>&nbsp;<em>file save game</em>, <span class="SpellE">sehingga</span> <span class="SpellE">ketika</span>&nbsp;<em>game</em>&nbsp;<span class="SpellE">keluar</span>&nbsp;<em>progress</em>&nbsp;<span class="SpellE">tidak</span>
+di-<em>reset</em>.</span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:3.0pt;
+margin-left:28.35pt;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><o:p>&nbsp;</o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.6.1<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Implementation 1- <span class="SpellE">PlayerPrefs</span></span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><span class="SpellE"><code><span style="font-size:10.0pt;font-family:Consolas;
+mso-fareast-font-family:Calibri;color:#24292F">PlayerPrefs</span></code></span><span style="font-family:&quot;Segoe UI&quot;,sans-serif;color:#24292F;background:white">&nbsp;pada
+unity <span class="SpellE">dapat</span> <span class="SpellE">digunakan</span> <span class="SpellE">untuk</span> <span class="SpellE">menyimpan</span>&nbsp;<em><span style="font-family:&quot;Segoe UI&quot;,sans-serif">save game</span></em>.</span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.6.2<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Implementation 2 - File </span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:0in;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><span class="SpellE"><span style="font-family:&quot;Segoe UI&quot;,sans-serif;
+color:#24292F;background:white">Buat</span></span><span style="font-family:
+&quot;Segoe UI&quot;,sans-serif;color:#24292F;background:white">&nbsp;<em><span style="font-family:&quot;Segoe UI&quot;,sans-serif">file save game</span></em>&nbsp;<span class="SpellE">secara</span> manual <span class="SpellE">sehingga</span> <span class="SpellE">dapat</span> <span class="SpellE">dienkripsi</span> <span class="SpellE">dengan</span> <span class="SpellE">metode</span> <span class="SpellE">apapun</span>.</span><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.6.3<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Selected Implementation</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><em><span style="font-family:&quot;Segoe UI&quot;,sans-serif;color:#24292F;background:white">Save
+game</span></em><span style="font-family:&quot;Segoe UI&quot;,sans-serif;color:#24292F;
+background:white">&nbsp;<span class="SpellE">akan</span> <span class="SpellE">menggunakan</span>&nbsp;</span><span class="SpellE"><code><span style="font-size:10.0pt;font-family:Consolas;
+mso-fareast-font-family:Calibri;color:#24292F">PlayerPrefs</span></code></span><span style="font-family:&quot;Segoe UI&quot;,sans-serif;color:#24292F;background:white">, <span class="SpellE">karena</span> <span class="SpellE">merupakan</span> <span class="SpellE">bawaan</span> Unity <span class="SpellE">sehingga</span> <span class="SpellE">lebih</span> <span class="SpellE">mudah</span> <span class="SpellE">pengerjaanya</span>.<o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:3.0pt;
+margin-left:56.7pt;text-indent:-28.35pt;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">3.7<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black">Cloud Save<o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;text-indent:9.0pt;line-height:normal"><span class="SpellE"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;
+color:#24292F;background:white">Semua</span></span><span style="font-size:12.0pt;
+font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white">&nbsp;<em>progress
+player</em>&nbsp;<span class="SpellE">akan</span> <span class="SpellE">disimpan</span>
+di <span class="SpellE">sebuah</span>&nbsp;<em>file save game</em>, <span class="SpellE">lalu</span> save <span class="SpellE">tersebut</span> <span class="SpellE">akan</span> <span class="SpellE">dikirimkan</span> <span class="SpellE">ke</span> cloud</span><span style="font-size:12.0pt;font-family:
+&quot;Times New Roman&quot;,serif"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.7.1<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Implementation 1 - Firebase</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><em><span style="font-size:12.0pt;color:#24292F;background:white">File save game</span></em><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:#24292F;
+background:white">&nbsp;<span class="SpellE">akan</span> <span class="SpellE">dikirim</span>
+<span class="SpellE">ke</span> Storage Firebase. <span class="SpellE">Implementasi</span>
+<span class="SpellE">ini</span> <span class="SpellE">memerlukan</span>&nbsp;</span><code><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:
+Calibri;color:#24292F">Firebase Unity SDK</span></code><span style="font-size:
+12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white">.</span><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif"><o:p></o:p></span></p>
+
+<p class="MsoNormal" style="margin-top:10.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:9.0pt;text-indent:-9.0pt;line-height:normal;mso-list:l3 level3 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><span style="mso-list:Ignore">3.7.2<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black">Selected Implementation</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><em><span style="font-size:12.0pt;color:#24292F;background:white">File save game</span></em><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;color:#24292F;
+background:white">&nbsp;<span class="SpellE">akan</span> <span class="SpellE">disimpan</span>
+di Storage Firebase, <span class="SpellE">karena</span> <span class="SpellE">lebih</span>
+<span class="SpellE">mudah</span> <span class="SpellE">implementasinya</span> <span class="SpellE">serta</span> Firebase <span class="SpellE">sudah</span> <span class="SpellE">didesain</span> <span class="SpellE">untuk</span> <span class="SpellE">digunakan</span> oleh <span class="SpellE">aplikasi</span>&nbsp;<em>mobile</em>.</span><i style="mso-bidi-font-style:normal"><span style="font-size:12.0pt;font-family:
+&quot;Times New Roman&quot;,serif"><o:p></o:p></span></i></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><i style="mso-bidi-font-style:normal"><o:p>&nbsp;</o:p></i></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:.5in;text-indent:-.25in;line-height:normal;mso-list:l3 level1 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;color:black"><span style="mso-list:Ignore">4<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Technical Design</span></b><b style="mso-bidi-font-weight:
+normal"><span style="font-size:16.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+3.0pt;margin-left:21.3pt;text-indent:-.25in;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">4.1</span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Class Diagram</span></i></b><b style="mso-bidi-font-weight:
+normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;
+color:black"><o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><span style="mso-no-proof:yes"><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_1" o:spid="_x0000_i1026" type="#_x0000_t75" style='width:476.4pt;
+ height:444.6pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="yazed%20materi%209_files/image003.emz" o:title=""
+  cropbottom="12871f" cropright="12964f"/>
+</v:shape><![endif]--><!--[if !vml]--><img border="0" width="635" height="593" src="yazed%20materi%209_files/image004.gif" v:shapes="Picture_x0020_1"><!--[endif]--></span></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+3.0pt;margin-left:21.3pt;text-indent:-.25in;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">4.2</span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Activity Diagram</span></i></b><b style="mso-bidi-font-weight:
+normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;
+color:black"><o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal"><o:p>&nbsp;</o:p></p>
+
+<p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
+line-height:normal"><span style="mso-no-proof:yes"><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_5" o:spid="_x0000_i1025" type="#_x0000_t75" style='width:275.4pt;
+ height:606pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="yazed%20materi%209_files/image005.emz" o:title=""
+  cropbottom="13185f" cropright="13398f"/>
+</v:shape><![endif]--><!--[if !vml]--><img border="0" width="367" height="808" src="yazed%20materi%209_files/image006.gif" v:shapes="Picture_x0020_5"><!--[endif]--></span></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+0in;margin-left:21.3pt;text-indent:-21.25pt;line-height:normal;mso-list:l3 level1 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;color:black"><span style="mso-list:Ignore">5<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Administrative Data</span></b><b style="mso-bidi-font-weight:
+normal"><span style="font-size:16.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:3.0pt;
+margin-left:28.35pt;text-indent:-.25in;line-height:normal;mso-list:l3 level2 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><span style="mso-list:Ignore">5.1</span></span></i></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Firebase</span></i></b><b style="mso-bidi-font-weight:normal"><i style="mso-bidi-font-style:normal"><span style="font-size:14.0pt;color:black"><o:p></o:p></span></i></b></p>
+
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:33.55pt;line-height:normal;border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;
+mso-border-shadow:yes"><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:&quot;Cambria&quot;,serif;mso-fareast-font-family:
+Cambria;mso-bidi-font-family:Cambria;color:black"><o:p>&nbsp;</o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-bottom:0in;line-height:normal;border:none;
+mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><b style="mso-bidi-font-weight:normal"><span style="font-size:12.0pt;font-family:
+&quot;Cambria&quot;,serif;mso-fareast-font-family:Cambria;mso-bidi-font-family:Cambria;
+color:black"><o:p>&nbsp;</o:p></span></b></p>
+
+<p class="MsoNormal" style="margin-top:12.0pt;margin-right:0in;margin-bottom:
+3.0pt;margin-left:.5in;text-indent:-.25in;line-height:normal;mso-list:l3 level1 lfo1;
+border:none;mso-padding-alt:31.0pt 31.0pt 31.0pt 31.0pt;mso-border-shadow:yes"><!--[if !supportLists]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;color:black"><span style="mso-list:Ignore">6<span style="font:7.0pt &quot;Times New Roman&quot;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span></b><!--[endif]--><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;font-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:
+Arial;color:black">Other Notes</span></b><b style="mso-bidi-font-weight:normal"><span style="font-size:16.0pt;color:black"><o:p></o:p></span></b></p>
+
+<p class="MsoNormal"><span class="SpellE"><span style="font-size:12.0pt;line-height:
+107%;font-family:&quot;Times New Roman&quot;,serif;color:#24292F;background:white">Dokumen</span></span><span style="font-size:12.0pt;line-height:107%;font-family:&quot;Times New Roman&quot;,serif;
+color:#24292F;background:white"> TDD <span class="SpellE">ini</span> <span class="SpellE">digunakan</span> <span class="SpellE">untuk</span> <span class="SpellE">menyelesaikan</span> <span class="SpellE">tugas</span> <span class="SpellE">DiLo</span> Game Academy.</span><span style="font-size:12.0pt;
+line-height:107%;font-family:&quot;Times New Roman&quot;,serif"> <br clear="all" style="mso-special-character:line-break;page-break-before:always">
+<o:p></o:p></span></p>
+
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+
+</div>
+
+
+
+
+</body></html>
