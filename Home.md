@@ -2943,7 +2943,7 @@ line-height:normal"><span style="mso-no-proof:yes"><!--[if gte vml 1]><v:shape
  height:444.6pt;visibility:visible;mso-wrap-style:square'>
  <v:imagedata src="TDD%20template_files/image003.emz" o:title="" cropbottom="12871f"
   cropright="12964f"/>
-</v:shape><![endif]--><!--[if !vml]--><img border="0" width="635" height="593" src="TDD%20template_files/image004.gif" v:shapes="Picture_x0020_1"><!--[endif]--></span></p>
+</v:shape><![endif]--><!--[if !vml]--><img border="0" width="635" height="593" src="TDD%20template_files/image004.jpg" v:shapes="Picture_x0020_1"><!--[endif]--></span></p>
 
 <p class="MsoNormal" align="center" style="margin-bottom:0in;text-align:center;
 line-height:normal"><o:p>&nbsp;</o:p></p>
