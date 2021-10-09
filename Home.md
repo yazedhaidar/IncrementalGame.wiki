@@ -29,39 +29,39 @@ Template Version history
 
 	2.1 [Target System Requirements](#21-target-system-requirements)
 
-	2.2 [Tools Used](#tools-used)
+	2.2 [Tools Used](#22-tools-used)
 
-	2.3 [Engines & Middleware](#engines-and-middleware)
+	2.3 [Engines & Middleware](#23-engines-and-middleware)
 
-	2.4 [\[File Format\]](#file-format)
+	2.4 [\[File Format\]](#24-file-format)
 
-	2.5 [Technical Code](#technical-code)
+	2.5 [Technical Code](#25-technical-code)
 
 3. [Technical Feature](#3-technical-feature)
 
-	3.1 [Auto Collect System](#auto-collect-system)
+	3.1 [Auto Collect System](#31-auto-collect-system)
 
-	3.2 [Tap to collect gold](#tap-to-collect-gold)
+	3.2 [Tap to collect gold](#32-tap-to-collect-gold)
 
-	3.3 [Upgrade Level Game](#upgrade-level-game)
+	3.3 [Upgrade Level Game](#33-upgrade-level-game)
 
-	3.4 [Unlock Resources](#unlock-resources)
+	3.4 [Unlock Resources](#34-unlock-resources)
 
-	3.5 [Achievement](#achievement)
+	3.5 [Achievement](#35-achievement)
 
-	3.6  [Local Save](#local-save)
+	3.6  [Local Save](#36-local-save)
 
-	3.7 [Cloud Save](#cloud-save)
+	3.7 [Cloud Save](#37-cloud-save)
 
 4. [Technical Design](#4-technical-design)
 
-	4.1[Class Diagram](#class-diagram)
+	4.1[Class Diagram](#41-class-diagram)
 
-	4.2[Activity Diagram](#activity-diagram)
+	4.2[Activity Diagram](#42-activity-diagram)
 
 5. [Administrative Data](#5-administrative-data)
 
-	5.1 [Firebase](#firebase)
+	5.1 [Firebase](#51-firebase)
 
 6. [Other Notes](#6-other-notes)
 
