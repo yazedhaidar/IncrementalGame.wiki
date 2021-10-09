@@ -23,7 +23,7 @@ Content version history
 
 [Table of Content](#table-of-content)
 
-1. [Introduction](#introduction)
+1. [Introduction](#1-introduction)
 
 2. [Technical Overview](#technical-overview)
 
