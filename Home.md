@@ -37,7 +37,7 @@ Content version history
 
 	2.5 [Technical Code](#technical-code)
 
-3. [Technical Feature](#technical-feature)
+3. [Technical Feature](#3=technical-feature)
 
 	3.1 [Auto Collect System](#auto-collect-system)
 
@@ -53,17 +53,17 @@ Content version history
 
 	3.7 [Cloud Save](#cloud-save)
 
-4. [Technical Design](#technical-design)
+4. [Technical Design](#4-technical-design)
 
 	4.1[Class Diagram](#class-diagram)
 
 	4.2[Activity Diagram](#activity-diagram)
 
-5. [Administrative Data](#administrative-data)
+5. [Administrative Data](#5-administrative-data)
 
 	5.1 [Firebase](#firebase)
 
-6. [Other Notes](#other-notes)
+6. [Other Notes](#6-other-notes)
 
 ## 1. Introduction
 Incremental Game merupakan game dimana player bertujuan menghasilkan gold untuk mengupgrade setiap resource yang ada untuk selalu memajukan progress-nya.
