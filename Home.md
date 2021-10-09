@@ -183,7 +183,7 @@ _File save game_ akan disimpan di Storage Firebase, karena lebih mudah implement
 ### 4.2 Activity Diagram
 ![activity](https://user-images.githubusercontent.com/88135665/136650321-91029b05-20a0-4c51-89b0-f3fd7d1c1d2d.jpg)
 
-## Administrative Data
+## 5. Administrative Data
 ### 5.1 Firebase
 
 
