@@ -37,7 +37,7 @@ Template Version history
 
 	2.5 [Technical Code](#technical-code)
 
-3. [Technical Feature](#3=technical-feature)
+3. [Technical Feature](#3-technical-feature)
 
 	3.1 [Auto Collect System](#auto-collect-system)
 
