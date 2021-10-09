@@ -25,9 +25,9 @@ Content version history
 
 1. [Introduction](#1-introduction)
 
-2. [Technical Overview](#technical-overview)
+2. [Technical Overview](#2-technical-overview)
 
-	2.1 [Target System Requirements](#target-system-requirements)
+	2.1 [Target System Requirements](#2.1-target-system-requirements)
 
 	2.2 [Tools Used](#tools-used)
 
