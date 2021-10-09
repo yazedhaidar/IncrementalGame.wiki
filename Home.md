@@ -19,7 +19,7 @@
 
 Template Version history
 
-Content version history
+[Content version history](#content-version-history)
 
 [Table of Content](#table-of-content)
 
