@@ -6,7 +6,7 @@
 
 |Time| Ver |author| changes
 |---------------------------------------------------------------------------------------------------------------------------------------|--|--|---------------------------------------------------------------------------------------------------------------------------------------|
-|  05-10-2020                                                                                                                                 |  0.0|yazed |Initial Document
+|  05-10-2020                                                                                                                                 |  0.0|[Yazed](https://github.com/yazedhaidar/)  |Initial Document
 | 07 - 10 - 2021 |0.1 |[Yazed](https://github.com/yazedhaidar/) |Introduction & Technical Content
 |  07 - 10 - 2021 |0.2|[Yazed](https://github.com/yazedhaidar/) |Pembuatan Game Save Lokal
 |  07 - 10 - 2021 |0.3|[Yazed](https://github.com/yazedhaidar/) |Pembuatan Game Save Cloud
