@@ -27,7 +27,7 @@ Template Version history
 
 2. [Technical Overview](#2-technical-overview)
 
-	2.1 [Target System Requirements](#2-1-target-system-requirements)
+	2.1 [Target System Requirements](#21-target-system-requirements)
 
 	2.2 [Tools Used](#tools-used)
 
