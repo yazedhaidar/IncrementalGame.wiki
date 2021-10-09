@@ -45,7 +45,7 @@ Template Version history
 
 	3.3 [Upgrade Level Game](#upgrade-level-game)
 
-	3.4 [Unlock Resources](#unlock-resources)
+	3.4 [Unlock Resources](#3-.-5-unlock-resources)
 
 	3.5 [Achievement](#achievement)
 
