@@ -179,6 +179,7 @@ _File save game_ akan disimpan di Storage Firebase, karena lebih mudah implement
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
+![class diagram gambar](https://user-images.githubusercontent.com/88135665/136650316-06146582-3a74-4985-8e64-b5b4ca6a53e1.jpg)
 ### 4.2 Activity Diagram
 
 ## Administrative Data
